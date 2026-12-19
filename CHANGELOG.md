@@ -2,6 +2,11 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## [2.1.0] - 2026-12-19
+
+### Added
+- AdonisJS 7 support (`@adonisjs/core` peer dependency is now `^6.17.0 || ^7.0.0`)
+
 ## [2.0.7] - 2025-08-05
  
 ### Added
