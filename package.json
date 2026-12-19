@@ -38,8 +38,8 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@adonisjs/assembler": "^7.0.0",
-    "@adonisjs/core": "^6.17.0",
+    "@adonisjs/assembler": "^8.6.2",
+    "@adonisjs/core": "^7.7.2",
     "@adonisjs/eslint-config": "^1.2.1",
     "@adonisjs/prettier-config": "^1.2.1",
     "@adonisjs/tsconfig": "^1.2.1",
@@ -57,7 +57,7 @@
     "typescript": "^5.3.3"
   },
   "peerDependencies": {
-    "@adonisjs/core": "^6.17.0"
+    "@adonisjs/core": "^6.17.0 || ^7.0.0"
   },
   "author": "Boris Abramov <boris@ideainc.eu>",
   "license": "MIT",
@@ -74,6 +74,8 @@
     "adonis",
     "adonis6",
     "adonisjs6",
+    "adonis7",
+    "adonisjs7",
     "api",
     "rest",
     "restful",
